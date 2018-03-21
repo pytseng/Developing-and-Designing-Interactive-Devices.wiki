@@ -139,6 +139,7 @@ void loop() {
 ## Part D. Logging values to the EEPROM and reading them back<br>
 1.Design your logger
 a. Turn in a copy of your final state diagram.
+![](https://drive.google.com/open?id=1c7EwbT-I_V4ycmJGClNmMBhKW7tJzCJU)
 
 2.Reading and writing values to the Arduino EEPROM<br>
 a. How many byte-sized data samples can you store on the Atmega328? 1024 byte<br>
@@ -147,7 +148,7 @@ b. How would you get your analog data from the ADC to be byte-sized? analog_data
 # Survival laser beam
 [Demo Video](https://youtu.be/zkxQt76c5qs)
 This is a cool survival gadget for surviving through the zombie apocalypse. When you want to get your way through a bunch of zombies, just tilt this stuff, then it will emit a powerful laser beam to demolish all those creatures in front of you. Meanwhile, this gadget record the humidity, temperature, and heat-index when emitting laser so you can check those record after you are in a safer area. 
-
+![](https://drive.google.com/open?id=1WmHsTGAto68DZlvpmiLmJddyIT4ffUx9)
 
 ```C++
 #include <LiquidCrystal.h>
